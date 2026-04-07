@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Mayan/OneDrive/Documents/Github/exp6/experiments/mlruns/1/models/m-44df7b36ce3a406a9540de67b81d2ac4/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.2
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-44df7b36ce3a406a9540de67b81d2ac4
+model_size_bytes: 196343
+model_uuid: m-44df7b36ce3a406a9540de67b81d2ac4
+prompts: null
+run_id: 90c75a36d3ed46869a592c12e6089a2c
+utc_time_created: '2026-03-22 08:47:49.253360'
